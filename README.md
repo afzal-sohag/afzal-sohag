@@ -1,18 +1,18 @@
 ### Hi there 👋
 
 ### Hi there 👋, my name is Afzal Hossain Sohag
-#### I am a professional fullstack Developer And SoftwareDeveloper
-![I am a professional fullstack Developer And SoftwareDeveloper](https://www.123rf.com/photo_44827463_web-development-illustration-flat-design-banner-illustration-of-web-development-concept-flat-design-.html)
+#### I am a professional full-stack Developer And software developer
+![I am a professional full-stack Developer And software developer](https://www.123rf.com/photo_44827463_web-development-illustration-flat-design-banner-illustration-of-web-development-concept-flat-design-.html)
 
 I made this project just for fun, it allows you to create nice and simple GitHub Readme files that you can copy/paste and use in your profile.
 
 Skills: VUE JS / REACT / JS / HTML / CSS / Node Js/C/ C++/ Python 
 
-- 🔭 I’m currently working on React Personal Portfolio 
+- 🔭 I’m currently working on a React Personal Portfolio 
 - 🌱 I’m currently learning Cyber Security 
 - 💬 Ask me about development 
 - 📫 How to reach me: sohagpe1@gmail.com 
-- ⚡ Fun fact: travelling , playing game 
+- ⚡ Fun fact: travelling, playing games 
 
 
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/afzal-sohag)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/afzal-sohag007//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/Afzal.Sohag007/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/https://www.instagram.com/afzalsohag7/?hl=en/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg' alt='stackoverflow' height='40'>](https://stackoverflow.com/users/https://stackoverflow.com/users/19320548/afzal-hossain-sohag)  
