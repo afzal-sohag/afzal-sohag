@@ -1,53 +1,56 @@
-# Hi, I'm Afzal Hossain Sohag 👋
+# Afzal Hossain Sohag
 
-### Computer Science Graduate Student | Graduate Research Assistant | Cybersecurity & Machine Learning
+**Computer Science Graduate Student | Cybersecurity | Machine Learning**
 
-I'm a Computer Science graduate student and Graduate Research Assistant at **Florida Polytechnic University**, with interests in cybersecurity, machine learning, and intelligent systems.
+I'm pursuing my M.S. in Computer Science at **Florida Polytechnic University**, where I also work as a Graduate Research Assistant.
 
-My work focuses on applying machine learning and AI techniques to cybersecurity challenges, particularly in **cyber-physical systems, power grid security, and network intrusion detection**.
+Most of my interests sit at the intersection of cybersecurity and machine learning. I'm particularly interested in understanding how intelligent systems can help identify security threats, how cyberattacks affect critical infrastructure, and how we can make these systems more reliable.
 
-I enjoy building practical, research-driven projects that connect machine learning, optimization, and software engineering to solve real-world problems.
+My current work revolves around power grid cybersecurity, network intrusion detection, and machine learning applications for cyber-physical systems. Outside research, I enjoy turning ideas into working software and experimenting with different approaches to practical engineering problems.
 
-### 🔬 Research Interests
+### Areas I Work On
 
 - Cybersecurity and Network Intrusion Detection
 - Machine Learning and Deep Learning
-- AI for Cyber-Physical System Security
 - Power Grid and Industrial Control System Security
-- Trustworthy AI and LLM-based Security Applications
-- Risk-Aware Optimization and Intelligent Systems
+- Cyber-Physical Systems
+- LLMs and Security Applications
+- Risk-Aware Optimization
 
-### 🛠️ Technical Skills
+### Tools & Technologies
 
-**Programming:** Python, C, C++, JavaScript  
-**Machine Learning:** Scikit-learn, PyTorch, Pandas, NumPy  
-**AI & LLMs:** Hugging Face, Transformers, LoRA, QLoRA  
-**Data Science:** Data Analysis, Statistical Modeling, Data Visualization  
-**Optimization:** Mathematical Optimization, Gurobi  
-**Development Tools:** Git, GitHub, VS Code, Linux
+**Languages:** Python, C, C++, JavaScript
 
-### 🚀 Selected Projects
+**Machine Learning:** Scikit-learn, PyTorch, Hugging Face, Pandas, NumPy
 
-- **[Self-Healing ML Pipeline](https://github.com/afzal-sohag/self-healing-ml-pipeline)** — Automated data drift detection, model retraining, and performance-based model promotion.
-- **Network Intrusion Detection** — Machine learning and LLM-based approaches for identifying cybersecurity threats.
-- **Cyber-Risk-Aware Power Grid Security** — Integrating cybersecurity risk assessment with power system operational optimization.
-- **Android Malware Detection** — Machine learning approaches for Android application security.
+**AI:** Transformers, LoRA, QLoRA
 
-### 🎓 Education
+**Optimization:** Gurobi
+
+**Development:** Git, GitHub, VS Code, Linux
+
+### A Few Things I've Built
+
+- **[Self-Healing ML Pipeline](https://github.com/afzal-sohag/self-healing-ml-pipeline)** — A project exploring how an ML system can detect data drift, retrain when needed, and promote a new model only when it meets performance requirements.
+- **Network Intrusion Detection** — Exploring machine learning and language-model-based approaches to identifying malicious network activity.
+- **Cyber-Risk-Aware Power Grid Security** — Research on connecting cyber-risk assessment with power system operational decisions.
+- **Android Malware Detection** — Exploring machine learning techniques for detecting potentially malicious Android applications.
+
+### Education
 
 **M.S. in Computer Science**  
-Florida Polytechnic University, Florida, USA  
-Expected Graduation: May 2027
+Florida Polytechnic University, USA  
+Expected May 2027
 
 **B.S. in Computer Science and Engineering**  
 Metropolitan University, Bangladesh
 
-### 📫 Connect With Me
+### Find Me Elsewhere
 
-- **Email:** sohagpe1@gmail.com
-- **GitHub:** [@afzal-sohag](https://github.com/afzal-sohag)
-- **LinkedIn:** [Afzal Hossain Sohag](https://www.linkedin.com/in/afzal-sohag007/)
+- Email: sohagpe1@gmail.com
+- LinkedIn: [Afzal Hossain Sohag](https://www.linkedin.com/in/afzal-sohag007/)
+- GitHub: [afzal-sohag](https://github.com/afzal-sohag)
 
 ---
 
-*Interested in cybersecurity, machine learning, and building intelligent systems that address real-world security challenges.*
+*I like working on problems where cybersecurity, intelligent systems, and real-world engineering meet.*
