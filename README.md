@@ -1,34 +1,53 @@
-### Hi there 👋
+# Hi, I'm Afzal Hossain Sohag 👋
 
-### Hi there 👋, my name is Afzal Hossain Sohag
-#### I am a professional full-stack Developer And software developer
-![I am a professional full-stack Developer And software developer](https://www.123rf.com/photo_44827463_web-development-illustration-flat-design-banner-illustration-of-web-development-concept-flat-design-.html)
+### Computer Science Graduate Student | Graduate Research Assistant | Cybersecurity & Machine Learning
 
-I made this project just for fun, it allows you to create nice and simple GitHub Readme files that you can copy/paste and use in your profile.
+I'm a Computer Science graduate student and Graduate Research Assistant at **Florida Polytechnic University**, with interests in cybersecurity, machine learning, and intelligent systems.
 
-Skills: VUE JS / REACT / JS / HTML / CSS / Node Js/C/ C++/ Python 
+My work focuses on applying machine learning and AI techniques to cybersecurity challenges, particularly in **cyber-physical systems, power grid security, and network intrusion detection**.
 
-- 🔭 I’m currently working on a React Personal Portfolio 
-- 🌱 I’m currently learning Cyber Security 
-- 💬 Ask me about development 
-- 📫 How to reach me: sohagpe1@gmail.com 
-- ⚡ Fun fact: travelling, playing games 
+I enjoy building practical, research-driven projects that connect machine learning, optimization, and software engineering to solve real-world problems.
 
+### 🔬 Research Interests
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/afzal-sohag)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/afzal-sohag007//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/Afzal.Sohag007/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/https://www.instagram.com/afzalsohag7/?hl=en/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg' alt='stackoverflow' height='40'>](https://stackoverflow.com/users/https://stackoverflow.com/users/19320548/afzal-hossain-sohag)  
+- Cybersecurity and Network Intrusion Detection
+- Machine Learning and Deep Learning
+- AI for Cyber-Physical System Security
+- Power Grid and Industrial Control System Security
+- Trustworthy AI and LLM-based Security Applications
+- Risk-Aware Optimization and Intelligent Systems
 
-<a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a> 
+### 🛠️ Technical Skills
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=afzal-sohag)](https://github.com/ryo-ma/github-profile-trophy)
+**Programming:** Python, C, C++, JavaScript  
+**Machine Learning:** Scikit-learn, PyTorch, Pandas, NumPy  
+**AI & LLMs:** Hugging Face, Transformers, LoRA, QLoRA  
+**Data Science:** Data Analysis, Statistical Modeling, Data Visualization  
+**Optimization:** Mathematical Optimization, Gurobi  
+**Development Tools:** Git, GitHub, VS Code, Linux
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=afzal-sohag)](https://github.com/anuraghazra/github-readme-stats)
+### 🚀 Selected Projects
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=afzal-sohag&show_icons=true&count_private=true)  
+- **[Self-Healing ML Pipeline](https://github.com/afzal-sohag/self-healing-ml-pipeline)** — Automated data drift detection, model retraining, and performance-based model promotion.
+- **Network Intrusion Detection** — Machine learning and LLM-based approaches for identifying cybersecurity threats.
+- **Cyber-Risk-Aware Power Grid Security** — Integrating cybersecurity risk assessment with power system operational optimization.
+- **Android Malware Detection** — Machine learning approaches for Android application security.
 
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=afzal-sohag)  
+### 🎓 Education
 
-![GitHub metrics](https://metrics.lecoq.io/afzal-sohag)  
+**M.S. in Computer Science**  
+Florida Polytechnic University, Florida, USA  
+Expected Graduation: May 2027
 
-![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=afzal-sohag)  
+**B.S. in Computer Science and Engineering**  
+Metropolitan University, Bangladesh
 
-![Profile views](https://gpvc.arturio.dev/afzal-sohag)  
+### 📫 Connect With Me
+
+- **Email:** sohagpe1@gmail.com
+- **GitHub:** [@afzal-sohag](https://github.com/afzal-sohag)
+- **LinkedIn:** [Afzal Hossain Sohag](https://www.linkedin.com/in/afzal-sohag007/)
+
+---
+
+*Interested in cybersecurity, machine learning, and building intelligent systems that address real-world security challenges.*
